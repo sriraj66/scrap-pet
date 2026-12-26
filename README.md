@@ -1,6 +1,8 @@
 
 # Scrap Pet 🐱
 
+**Live:** https://sriraj66.github.io/scrap-pet/
+
 Scrap Pet is a lightweight web scraping tool designed for developers to easily fetch and analyze web page content. Built with modern web technologies, this tool provides a simple interface to extract HTML and metadata from a given URL. 
 
 Developed by **Sriram Rajagopalan**, Scrap Pet is ideal for quick web content analysis and educational purposes.
@@ -68,13 +70,13 @@ When you scrape a URL, the result will display:
 
 - **Frontend**: HTML, CSS, JavaScript
 - **Styling**: Custom CSS, Animate.css
-- **Backend**: Requires a server to handle the `/scrape` POST request [Node js].
+- **Proxy**: Pages are fetched through the public `cors-anywhere` demo server, which requires [requesting temporary access](https://cors-anywhere.herokuapp.com/corsdemo) and may refuse requests.
 
 ---
 
 ## License
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+This project is licensed under the MIT License.
 
 ---
 
@@ -82,6 +84,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 - **Developer**: Sriram Rajagopalan  
 - **Portfolio**: [https://sriraj66.github.io](https://sriraj66.github.io)  
-- **Instagram**: [@sriramrajagopalan](#)  
+- **Instagram**: [@_srii_6](https://www.instagram.com/_srii_6/)
 
 Feel free to reach out with feedback or suggestions! 😊
